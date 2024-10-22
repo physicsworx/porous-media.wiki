@@ -6,3 +6,6 @@
 
 #### Articles
 [R software packages as a tool for evaluating soil physical and hydraulic properties](https://www.sciencedirect.com/science/article/pii/S0168169919306386?via%3Dihub)<br>
+
+#### Tools
+[porepy examples](https://github.com/PMEAL/porespy/tree/dev/examples/simulations/tutorials)
