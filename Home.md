@@ -1,3 +1,8 @@
-#### Soil Physics
+## Porous Media
 
-[Soil Physics](https://cran.r-project.org/web/packages/soilphysics/vignettes/vignette.html)
+[Soil Physics](https://cran.r-project.org/web/packages/soilphysics/vignettes/vignette.html)<br>
+
+[Noah-MP](https://ral.ucar.edu/sites/default/files/docs/noahmp_tutorial_ams_cenlinhe_27jan2024.pdf)<br>
+
+#### Articles
+[R software packages as a tool for evaluating soil physical and hydraulic properties](https://www.sciencedirect.com/science/article/pii/S0168169919306386?via%3Dihub)<br>
