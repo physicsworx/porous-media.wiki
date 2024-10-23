@@ -6,6 +6,8 @@
 
 [Noah-MP](https://ral.ucar.edu/sites/default/files/docs/noahmp_tutorial_ams_cenlinhe_27jan2024.pdf)<br>
 
+[TEROS 12 Soil Moisture Sensor](https://www.mdpi.com/1424-8220/24/7/2206)<br>
+
 #### Articles
 [R software packages as a tool for evaluating soil physical and hydraulic properties](https://www.sciencedirect.com/science/article/pii/S0168169919306386?via%3Dihub)<br>
 
