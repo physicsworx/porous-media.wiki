@@ -2,6 +2,8 @@
 
 [Soil Physics](https://cran.r-project.org/web/packages/soilphysics/vignettes/vignette.html)<br>
 
+[Soil Texture](https://www.biologysimulations.com/post/how-to-use-the-soil-texture-triangle)<br>
+
 [Noah-MP](https://ral.ucar.edu/sites/default/files/docs/noahmp_tutorial_ams_cenlinhe_27jan2024.pdf)<br>
 
 #### Articles
